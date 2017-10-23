@@ -3,6 +3,14 @@
     {
       entities: {
         users: {
+          1: {
+            id: 1,
+            fname: Peter,
+            lname: Parker,
+            image_url: "",
+          }
+          2: {
+          }
         }
         posts: {
         }
