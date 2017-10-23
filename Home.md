@@ -5,7 +5,7 @@ Welcome to the facebook_lite wiki!
 [Heroku Link]()
 
 + [MVP List](MVP-List)
-+ [Schema](Database Schema)
++ [Schema](Database-Schema)
 + [Routes](Routes)
 + [Sample State](Sample-State)
 + [Component Hierarchy](Component-Hierarchy)
