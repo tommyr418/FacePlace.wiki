@@ -15,7 +15,7 @@
  | created_at | datetime | not null | 
  | updated_at | datetime | not null |  
 
-## profile
+## profiles
  | Column Name | Data Type | Details | 
  | - | - | - | 
  | id | int | not null, primary key | 
@@ -26,4 +26,15 @@
  | relationship_with | string | | 
  | created_at | datetime | not null |
  | updated_at | datetime | not null | 
+
+## posts 
+ | Column Name | Data Type | Details | 
+ | - | - | - | 
+ | id | int | not null, primary key | 
+ | author_id | int | not null, foreign key | 
+ | wall_id | int | not null, foreign key | 
+ | body | text | not null | 
+ | created_at | datetime | not null |
+ | updated_at | datetime | not null | 
+ 
  
