@@ -26,3 +26,11 @@
 + `POST /api/posts/:id/comments` - comments on a post
 + `PATCH /api/comments/:id` - edit a comment
 + `DELETE /api/comment/:id` - delete a comment
+
+## Frontend Routes
++ `/login`
++ `/signup`
++ `/newsfeed`
++ `/users/userId`
++ `/posts`
++ `/post/postId`
