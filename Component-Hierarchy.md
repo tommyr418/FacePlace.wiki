@@ -20,3 +20,9 @@
     + `right side nav`
     + `links`
     + `explore links` 
+
++ `main` 
+    + `new post input`
+    + `news feed`
+    + `profile`
+    + `user wall` 
