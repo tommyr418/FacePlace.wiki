@@ -15,7 +15,7 @@
     + `login`
     + `user nav`
 
-+ `Right Aside`
++ `Left Aside`
     + `recent logins` - (bonus feature)
     + `right side nav`
     + `links`
@@ -26,3 +26,8 @@
     + `news feed`
     + `profile`
     + `user wall` 
+
++ `Right aside`
+    + `stories`
+    + `events`
+    + `recommendations`
