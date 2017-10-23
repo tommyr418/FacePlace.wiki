@@ -27,6 +27,17 @@
  | created_at | datetime | not null |
  | updated_at | datetime | not null | 
 
+
+## friends
+ | Column Name | Data Type | Details | 
+ | - | - | - | 
+ | id | int | not null, primary key | 
+ | requester_id | int | not null, foreign key | 
+ | recipient_id | int | not null, foreign key | 
+ | status | string | not null, default: 'pending' | 
+ | created_at | datetime | not null |
+ | updated_at | datetime | not null | 
+
 ## posts 
  | Column Name | Data Type | Details | 
  | - | - | - | 
@@ -37,4 +48,12 @@
  | created_at | datetime | not null |
  | updated_at | datetime | not null | 
  
- 
+## comments 
+ | Column Name | Data Type | Details | 
+ | - | - | - | 
+ | id | int | not null, primary key | 
+ | author_id | int | not null, foreign key | 
+ | post_id | int | not null, foreign key | 
+ | body | text | not null | 
+ | created_at | datetime | not null |
+ | updated_at | datetime | not null | 
