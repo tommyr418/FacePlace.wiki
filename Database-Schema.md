@@ -2,7 +2,7 @@
 
 ## users
  | Column Name | Data type | Details | 
- | ----------- | --------- | ------- | 
+ | - | - | - | 
  | id | int | not null, primary key | 
  | fname | string | not null, indexed |
  | lname | string | not null, indexed | 
@@ -14,3 +14,16 @@
  | session token | string | not null |
  | created_at | datetime | not null | 
  | updated_at | datetime | not null |  
+
+## profile
+ | Column Name | Data Type | Details | 
+ | - | - | - | 
+ | id | int | not null, primary key | 
+ | user_id | int | not null, foreign key | 
+ | phone_number | string | | 
+ | study_at | string | | 
+ | work_at | string | | 
+ | relationship_with | string | | 
+ | created_at | datetime | not null |
+ | updated_at | datetime | not null | 
+ 
