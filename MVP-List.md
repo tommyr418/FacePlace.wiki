@@ -8,44 +8,44 @@ facebook_lite(temporary name), a Facebook clone, is a social media application t
 
 4. Profiles
 
--Users can create, view (show only), and edit profiles . 
+- Users can create, view (show only), and edit profiles . 
 
--Adequate styling . 
+- Adequate styling . 
 
--Smooth, bug-free navigation . 
+- Smooth, bug-free navigation . 
 
--Adequate and appropriate seeds to demonstrate the feature . 
+- Adequate and appropriate seeds to demonstrate the feature . 
 
 
 5. Friending
 
--Users can 'friend' other users, the activity and posts of friends will show up on the users news feed . 
+- Users can 'friend' other users, the activity and posts of friends will show up on the users news feed . 
 
--Adequate styling . 
+- Adequate styling . 
 
--Smooth, bug-free navigation . 
+- Smooth, bug-free navigation . 
 
--Adequate and appropriate seeds to demonstrate the feature . 
+- Adequate and appropriate seeds to demonstrate the feature . 
 
 
 6. Comments and Posts
 
--Users have a wall of posts that others can see, users can create posts on their own walls or their friend's walls, the posts can be commented on, the comments themselves can be replied to . 
+- Users have a wall of posts that others can see, users can create posts on their own walls or their friend's walls, the posts can be commented on, the comments themselves can be replied to . 
 
--Adequate styling . 
+- Adequate styling . 
 
--Smooth, bug-free navigation . 
+- Smooth, bug-free navigation . 
 
--Adequate and appropriate seeds to demonstrate the feature . 
+- Adequate and appropriate seeds to demonstrate the feature . 
 
 
 7. News Feed
 
--Users can see the recent activity and posts of friends in a index of posts called the news feed . 
+- Users can see the recent activity and posts of friends in a index of posts called the news feed . 
 
--Adequate styling . 
+- Adequate styling . 
 
--Smooth, bug-free navigation . 
+- Smooth, bug-free navigation . 
 
--Adequate and appropriate seeds to demonstrate the feature . 
+- Adequate and appropriate seeds to demonstrate the feature . 
 
