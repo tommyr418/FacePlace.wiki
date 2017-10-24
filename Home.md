@@ -1,4 +1,4 @@
-Welcome to the facebook_lite wiki!
+Welcome to the FacePlace wiki!
 
 #FacePlace proposal
 
