@@ -1,6 +1,6 @@
 Welcome to the facebook_lite wiki!
 
-#FacePlacee proposal
+#FacePlace proposal
 
 [Heroku Link]()
 
