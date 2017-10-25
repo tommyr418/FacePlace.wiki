@@ -2,7 +2,7 @@ Welcome to the FacePlace wiki!
 
 #FacePlace proposal
 
-[Heroku Link]()
+[Heroku Link](https://faceplace2017.herokuapp.com/)
 
 + [MVP List](MVP-List)
 + [Schema](Database-Schema)
