@@ -7,6 +7,11 @@
 + `GET /api/users/:id` - fetches user information for rendering show page
 + `PATCH /api/users/:id` - edit user info
 
+## User-profiles
++ `POST /api/profiles` -add a piece of information to user profile
++ `PATCH /api/profiles/:profile_id`
++ `DELETE /api/profiles/:profile_id`
+
 ## Session
 + `POST /api/session` - login
 + `DELETE /api/session` - logout
