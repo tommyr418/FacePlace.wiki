@@ -20,10 +20,9 @@
  | - | - | - | 
  | id | int | not null, primary key | 
  | user_id | int | not null, foreign key | 
- | phone_number | string | | 
- | study_at | string | | 
- | work_at | string | | 
- | relationship_with | string | | 
+ | category | string | not null | 
+ | sub-category | string | not null | 
+ | value | string | not null |  
  | created_at | datetime | not null |
  | updated_at | datetime | not null | 
 
