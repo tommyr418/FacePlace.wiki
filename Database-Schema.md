@@ -31,8 +31,8 @@
  | Column Name | Data Type | Details | 
  | - | - | - | 
  | id | int | not null, primary key | 
- | requester_id | int | not null, foreign key | 
- | recipient_id | int | not null, foreign key | 
+ | friender_id | int | not null, foreign key | 
+ | friendee_id | int | not null, foreign key | 
  | created_at | datetime | not null |
  | updated_at | datetime | not null | 
 
@@ -42,7 +42,7 @@
  | id | int | not null, primary key | 
  | requester_id | int | not null, foreign key | 
  | recipient_id | int | not null, foreign key |
- | status | string | not null, defaul: 'pending' |
+ | status | string | not null, default: 'pending' |
  | created_at | datetime | not null |
  | updated_at | datetime | not null | 
 
