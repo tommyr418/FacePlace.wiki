@@ -33,7 +33,16 @@
  | id | int | not null, primary key | 
  | requester_id | int | not null, foreign key | 
  | recipient_id | int | not null, foreign key | 
- | status | string | not null, default: 'pending' | 
+ | created_at | datetime | not null |
+ | updated_at | datetime | not null | 
+
+## friend-requests
+ | Column Name | Data Type | Details | 
+ | - | - | - | 
+ | id | int | not null, primary key | 
+ | requester_id | int | not null, foreign key | 
+ | recipient_id | int | not null, foreign key |
+ | status | string | not null, defaul: 'pending' |
  | created_at | datetime | not null |
  | updated_at | datetime | not null | 
 
