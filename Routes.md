@@ -17,8 +17,10 @@
 + `DELETE /api/session` - logout
 
 ## Friending
-+ `POST /api/friends/:id` - add friend, request sent to recipient from user 
-+ `DELETE /api/friends/:id` - removes a friend, reject a friend request, or retract a friend request
++ `POST /api/users/:user_id/friends` - add friend, will hit on accepting of friend request
++ `DELETE /api/friends/:id` - remove friend
++ `POST /api/users/:user_id/friend_requests` - send request to a user
++ `PATCH /api/friend_request/:id` - used to change status of request
 
 ## Posting
 + `GET /api/posts` - fetch index of post for wall or news feed
