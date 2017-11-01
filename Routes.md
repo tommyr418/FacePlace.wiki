@@ -6,6 +6,7 @@
 + `POST /api/users` - sign up
 + `GET /api/users/:id` - fetches user information for rendering show page
 + `PATCH /api/users/:id` - edit user info
++ `GET /api/users` - used to fetch friends and potential friends
 
 ## User-profiles
 + `POST /api/profiles` -add a piece of information to user profile
